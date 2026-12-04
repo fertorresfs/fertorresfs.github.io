@@ -1,60 +1,71 @@
-<a href="https://fertorresfs.github.io/" target="_blank"><img src="https://sn3301files.storage.live.com/y4mNCIAmDTGUWrNF_Sb6sshWIrO3WtI2jkTREJIJ0HK956N20KLStSkKiFNV_xHoVau_EbGBgSlhs9A7Gk0r4dP_rXc090cTtcgvQRwoktKvyJR_iD0sQISZCfjnXGNeEXhjJ-98m6fI3ftyHCpbezy9lEeFTsSJ2Ex4gsrt0EQvOF3kvG52qffab-Rfv0O50Eqrg7tJOxtsKf79mDbVu8JfA/GitHub%20Banner_png.png?psid=1&width=1366&height=415"/></a>
+---
+title: Fernando Torres Ferreira da Silva
+description: Ciência de Dados, NLP e Engenharia de Dados
+lang: pt-BR
+---
 
-## `Always a Student.`
+<style>
+  .portfolio { --ink: #193545; --muted: #405764; --accent: #08665e; --line: #d4e3e6; color: var(--ink); }
+  .portfolio h2, .portfolio h3 { color: var(--ink); }
+  .portfolio a { color: #075d65; text-decoration: underline; text-underline-offset: .18em; }
+  .portfolio a:focus-visible { outline: 3px solid #08766a; outline-offset: 4px; border-radius: 2px; }
+  .portfolio .intro { font-size: 1.1em; max-width: 64ch; }
+  .portfolio .links { display: flex; flex-wrap: wrap; gap: .45rem .95rem; margin: .9rem 0 1.6rem; }
+  .portfolio .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .9rem; }
+  .portfolio article { padding: 1.05rem; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: .7rem; background: #f8fbfb; overflow-wrap: anywhere; }
+  .portfolio article h3 { margin: .2rem 0 .5rem; line-height: 1.25; }
+  .portfolio article p { margin: 0 0 .65rem; }
+  .portfolio .label { color: var(--accent); font-size: .8em; font-weight: 700; }
+  .portfolio .note { color: var(--muted); font-size: .93em; }
+  .portfolio article ul { padding-left: 1.1em; margin: 0; }
+</style>
 
-_Projects_ | _Link_ | _Courses_ | _Link_
---- | --- | --- | --- |
-Internal School Management System | [Link](url) | Information Security Awareness| [Link](url)
-Internal Threats - Practices for Mitigating Human Vulnerabilities | [Link](url) | IT Infrastructure | [Link](url)
-Web Tool for IT Management in Microenterprises | [Link](url) | Introduction to Computer Science | [Link](intro_ciencia_comp.md)
-Java Application with Swing and DB4O - Object Oriented Database | [Link](url) | Python | [Link](url)
-Java Application with Swing and Data Persistence | [Link](url) | Object Oriented Programming with Python | [Link](url)
-Corporate Intranet Portal Web Application | [Link](url) |
-Data Connection and Replication in Heterogeneous Distributed Databases | [Link](url) |
-ForExSys - Forensic Expert System | [ForExSys](https://forexsys.carrd.co)
+<div class="portfolio" lang="pt-BR">
+  <p class="intro">Sou cientista de dados e mestrando em Ciências de Computação e Matemática Computacional no ICMC-USP. Minha pesquisa é em processamento de linguagem natural para acessibilidade. Também desenvolvo pipelines de dados para conformidade e aplicações de IA com a comunidade Data Science Enthusiasts (DSE).</p>
+  <nav class="links" aria-label="Perfis profissionais e acadêmicos">
+    <a href="https://www.linkedin.com/in/fertorresfs/">LinkedIn</a>
+    <a href="https://github.com/fertorresfs">GitHub</a>
+    <a href="https://lattes.cnpq.br/1753444674645242">Currículo Lattes</a>
+    <a href="https://orcid.org/0000-0002-8212-4976">ORCID</a>
+  </nav>
 
-## Posts
+  <h2 id="projetos">Projetos selecionados</h2>
+  <div class="cards">
+    <article aria-labelledby="rabbit-aac">
+      <p class="label">Pesquisa · NLP · Acessibilidade</p>
+      <h3 id="rabbit-aac">Rabbit-AAC</h3>
+      <p>Como reduzir o esforço de digitação em Comunicação Aumentativa e Alternativa? Na pesquisa, desenvolvo e avalio uma abordagem que combina busca por prefixo e modelos de linguagem para sugerir palavras em português.</p>
+      <p class="note"><strong>Estágio:</strong> trabalho apresentado no WebMedia 2026. A avaliação computacional não equivale a uma validação com usuários.</p>
+      <ul>
+        <li><a href="https://www.webmedia.org.br/sessoes-tecnicas-programacao/index.html">Ver Rabbit-AAC na programação do WebMedia</a></li>
+        <li><a href="https://github.com/fertorresfs/vox_recom_nlp">Explorar o protótipo público VoxRecomNLP</a></li>
+      </ul>
+    </article>
+    <article aria-labelledby="ofac">
+      <p class="label">Engenharia de dados · Conformidade</p>
+      <h3 id="ofac">Pipeline de dados OFAC</h3>
+      <p>Desenvolvi um notebook em Python e pandas para consolidar arquivos públicos de sanções, unindo registros, endereços e nomes alternativos em uma base padronizada. O fluxo também gera um relatório de qualidade.</p>
+      <p class="note"><strong>Estágio:</strong> notebook público. A execução ainda depende de configuração do ambiente.</p>
+      <ul>
+        <li><a href="https://github.com/fertorresfs/Pipeline-Automatizado-de-Limpeza-de-Dados/blob/main/pipeline_csnu.ipynb">Abrir o notebook do pipeline OFAC</a></li>
+      </ul>
+    </article>
+    <article aria-labelledby="dse-assist">
+      <p class="label">IA aplicada · Projeto colaborativo</p>
+      <h3 id="dse-assist">DSE.Assist</h3>
+      <p>Assistente da comunidade Data Science Enthusiasts no Discord. O projeto usa busca semântica para recuperar informações que ajudam a fundamentar as respostas. Minha contribuição inclui o painel administrativo e o registro de interações no Chroma.</p>
+      <p class="note"><strong>Estágio:</strong> código público em projeto da comunidade DSE.</p>
+      <ul>
+        <li><a href="https://github.com/fertorresfs/dse_assist">Ver o código do DSE.Assist</a></li>
+        <li><a href="https://github.com/fertorresfs/dse_assist/commits/main/">Consultar o histórico de contribuições</a></li>
+      </ul>
+    </article>
+  </div>
 
-- [Introduction to Python](https://github.com/fertorresfs/introduction_to_python)
-- [Introduction to R](https://github.com/fertorresfs/introduction_to_r)
-- [Introdução à Ciência de Dados](https://github.com/fertorresfs/introducao_a_ciencia_de_dados)
-- [Análise de Dados com R](https://github.com/fertorresfs/analise_de_dados_com_r)
-- [Analyzing Video with OpenCV and NumPy](https://github.com/fertorresfs/Analyzing-Video-with-OpenCV-and-NumPy)
-- [Segmentacao_Subtopicos](https://github.com/fertorresfs/segmentacao_subtopicos)
-- [BERT](https://github.com/fertorresfs/bert)
-- [Colabs](https://github.com/fertorresfs/colabs)
-- [Quora Question Pairs](https://github.com/fertorresfs/quora_question_pairs)
-- [Image Classification with CNNs using Keras](https://github.com/fertorresfs/Image-Classification-with-CNNs-using-Keras)
-- [Facial Expression Recognition in Keras](https://github.com/fertorresfs/Facial-Expression-Recognition-in-Keras)
-- [Dataset Noticias Fernando](https://github.com/fertorresfs/dataset)
-
-## About
-
-- Experience in **Information and Communications Technology**, **Systems Development** and **Information Security**;
-- Undergraduated in **Database** at FATEC;
-- Bachelor's degree in **Data Science** at UNIVESP;
-- Post-graduate in MBA in **Information Security Management** at UNIARA;
-- Post-graduate in **Data Science and Big Data Analytics** at FAMEESP;
-- Post-gratuate in **Computer Networking and Cloud Computing** at ESTRATEGO;
-- Post-gratuate in **Software Engineering and Project Management** at ESTRATEGO;
-- Post-gratuate in **Digital Law** at Facuminas;
-- Post-gratuate in **Documents with an Emphasis on Judicial Expertise** at Faculdade BH;
-- Post-graduate in **Mathematics**, its Technologies and the World of Work at UFPI;
-- Post-graduate in **Languages**, its Technologies and the World of Work at UFPI;
-- Master's of Science in **Computer Science and Computational Mathematics** at USP.
-
-## Social Network
-
-<a href="http://lattes.cnpq.br/1753444674645242" target="_blank"><img src="https://img.icons8.com/ios-filled/50/000000/contract-job.png"/></a>
-<a href="https://github.com/fertorresfs" target="_blank"><img src="https://img.icons8.com/ios/50/000000/github--v1.png"/></a>
-<a href="https://www.facebook.com/fertorresfs" target="_blank"><img src="https://img.icons8.com/ios/50/000000/facebook-new.png"/></a>
-<a href="https://twitter.com/fertorresfs" target="_blank"><img src="https://img.icons8.com/ios/50/000000/twitter--v1.png"/></a>
-<a href="https://orcid.org/0000-0002-8212-4976" target="_blank"><img src="https://img.icons8.com/windows/50/000000/orcid.png"/></a>
-<a href="https://www.linkedin.com/in/fertorresfs/" target="_blank"><img src="https://img.icons8.com/ios/50/000000/linkedin-circled--v1.png"/></a>
-<a href="https://gitlab.com/fertorresfs" target="_blank"><img src="https://img.icons8.com/ios/50/000000/gitlab.png"/></a>
-
-
-
-
-
-
+  <h2 id="mais-projetos">Outros trabalhos e estudos</h2>
+  <ul>
+    <li><a href="https://github.com/fertorresfs/novadrivebank">NovaDriveBank</a>: projeto de bootcamp sobre risco de crédito, com modelo, aplicação web e exemplo de explicabilidade.</li>
+    <li><a href="https://github.com/fertorresfs/dse_meli_sync">DSE Meli Sync</a>: projeto colaborativo de integração com marketplace. Contribuí com previsão de faturamento e rotinas de pedidos e estoque.</li>
+    <li><a href="https://github.com/fertorresfs/introduction_to_python">Introdução ao Python</a>: material de estudo.</li>
+  </ul>
+</div>
